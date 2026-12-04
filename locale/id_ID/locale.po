@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Cross-Journal Role Manager\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04T10:00:00+07:00\n"
+"PO-Revision-Date: 2026-12-04T10:00:00+07:00\n"
+"Last-Translator: Indaka Barody\n"
+"Language-Team: Indonesian\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.crossJournalRoleManager.displayName"
+msgstr "Manajer Role Lintas Jurnal"
+
+msgid "plugins.generic.crossJournalRoleManager.description"
+msgstr "Memungkinkan Manajer Jurnal menetapkan dan memperbarui role pada jurnalnya sendiri bagi pengguna yang juga terdaftar di jurnal lain, tanpa memberikan akses ke profil akun global atau jurnal lainnya."
+
+msgid "plugins.generic.crossJournalRoleManager.action.assignRoles"
+msgstr "Atur Role"
+
+msgid "plugins.generic.crossJournalRoleManager.form.title"
+msgstr "Atur Role untuk {$userFullName}"
+
+msgid "plugins.generic.crossJournalRoleManager.form.notice"
+msgstr "Pengguna ini juga terdaftar pada satu atau lebih jurnal lain di portal ini. Anda hanya dapat menetapkan atau memperbarui role pengguna pada jurnal ini saja. Data profil akun global, kata sandi, dan role di jurnal lain tidak dapat diubah dari sini."
+
+msgid "plugins.generic.crossJournalRoleManager.form.userRoles"
+msgstr "Role pada Jurnal Ini"
+
+msgid "plugins.generic.crossJournalRoleManager.form.userRolesDescription"
+msgstr "Pilih satu atau lebih role untuk diberikan kepada pengguna ini pada jurnal ini. Menghapus semua centang akan mencabut akses pengguna hanya pada jurnal ini."
+
+msgid "plugins.generic.crossJournalRoleManager.notification.rolesUpdated"
+msgstr "Role pengguna pada jurnal ini berhasil diperbarui."
+
+msgid "plugins.generic.crossJournalRoleManager.error.cannotManageSiteAdmin"
+msgstr "Akun Administrator Situs tidak dapat dikelola oleh Manajer Jurnal."

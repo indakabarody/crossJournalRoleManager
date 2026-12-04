@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE locale SYSTEM "../../../../../lib/pkp/dtd/locale.dtd">
+<!--
+  * plugins/generic/crossJournalRoleManager/locale/id_ID/locale.xml
+  *
+  * Copyright (c) 2026 Indaka Barody
+  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
+  *
+  * Localization strings for id_ID.
+  -->
+<locale name="id_ID" full_name="Bahasa Indonesia">
+	<message key="plugins.generic.crossJournalRoleManager.displayName">Manajer Role Lintas Jurnal</message>
+	<message key="plugins.generic.crossJournalRoleManager.description">Memungkinkan Manajer Jurnal menetapkan dan memperbarui role pada jurnalnya sendiri bagi pengguna yang juga terdaftar di jurnal lain, tanpa memberikan akses ke profil akun global atau jurnal lainnya.</message>
+	<message key="plugins.generic.crossJournalRoleManager.action.assignRoles">Atur Role</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.title">Atur Role untuk {$userFullName}</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.notice">Pengguna ini juga terdaftar pada satu atau lebih jurnal lain di portal ini. Anda hanya dapat menetapkan atau memperbarui role pengguna pada jurnal ini saja. Data profil akun global, kata sandi, dan role di jurnal lain tidak dapat diubah dari sini.</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.userRoles">Role pada Jurnal Ini</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.userRolesDescription">Pilih satu atau lebih role untuk diberikan kepada pengguna ini pada jurnal ini. Menghapus semua centang akan mencabut akses pengguna hanya pada jurnal ini.</message>
+	<message key="plugins.generic.crossJournalRoleManager.notification.rolesUpdated">Role pengguna pada jurnal ini berhasil diperbarui.</message>
+	<message key="plugins.generic.crossJournalRoleManager.error.cannotManageSiteAdmin">Akun Administrator Situs tidak dapat dikelola oleh Manajer Jurnal.</message>
+</locale>

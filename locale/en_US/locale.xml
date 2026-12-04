@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE locale SYSTEM "../../../../../lib/pkp/dtd/locale.dtd">
+<!--
+  * plugins/generic/crossJournalRoleManager/locale/en_US/locale.xml
+  *
+  * Copyright (c) 2026 Indaka Barody
+  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
+  *
+  * Localization strings for en_US.
+  -->
+<locale name="en_US" full_name="U.S. English">
+	<message key="plugins.generic.crossJournalRoleManager.displayName">Cross-Journal Role Manager</message>
+	<message key="plugins.generic.crossJournalRoleManager.description">Allows Journal Managers to assign and update roles within their own journal for users who are also enrolled in other journals, without granting access to global account details or other journals.</message>
+	<message key="plugins.generic.crossJournalRoleManager.action.assignRoles">Assign Roles</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.title">Assign Roles for {$userFullName}</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.notice">This user is enrolled in one or more other journals on this site. You can assign or update their roles for this journal only. Global account profile details, password, and roles in other journals cannot be modified here.</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.userRoles">Roles in this Journal</message>
+	<message key="plugins.generic.crossJournalRoleManager.form.userRolesDescription">Select one or more roles to assign to this user in the current journal. Unchecking all roles will remove this user from the current journal only.</message>
+	<message key="plugins.generic.crossJournalRoleManager.notification.rolesUpdated">The user's roles in this journal have been updated.</message>
+	<message key="plugins.generic.crossJournalRoleManager.error.cannotManageSiteAdmin">Site Administrator accounts cannot be managed by Journal Managers.</message>
+</locale>

@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Cross-Journal Role Manager\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04T10:00:00+07:00\n"
+"PO-Revision-Date: 2026-12-04T10:00:00+07:00\n"
+"Last-Translator: Indaka Barody\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.crossJournalRoleManager.displayName"
+msgstr "Cross-Journal Role Manager"
+
+msgid "plugins.generic.crossJournalRoleManager.description"
+msgstr "Allows Journal Managers to assign and update roles within their own journal for users who are also enrolled in other journals, without granting access to global account details or other journals."
+
+msgid "plugins.generic.crossJournalRoleManager.action.assignRoles"
+msgstr "Assign Roles"
+
+msgid "plugins.generic.crossJournalRoleManager.form.title"
+msgstr "Assign Roles for {$userFullName}"
+
+msgid "plugins.generic.crossJournalRoleManager.form.notice"
+msgstr "This user is enrolled in one or more other journals on this site. You can assign or update their roles for this journal only. Global account profile details, password, and roles in other journals cannot be modified here."
+
+msgid "plugins.generic.crossJournalRoleManager.form.userRoles"
+msgstr "Roles in this Journal"
+
+msgid "plugins.generic.crossJournalRoleManager.form.userRolesDescription"
+msgstr "Select one or more roles to assign to this user in the current journal. Unchecking all roles will remove this user from the current journal only."
+
+msgid "plugins.generic.crossJournalRoleManager.notification.rolesUpdated"
+msgstr "The user's roles in this journal have been updated."
+
+msgid "plugins.generic.crossJournalRoleManager.error.cannotManageSiteAdmin"
+msgstr "Site Administrator accounts cannot be managed by Journal Managers."
